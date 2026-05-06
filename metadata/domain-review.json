@@ -1,0 +1,73 @@
+{
+  "repo": "notion-rel-failover-dock",
+  "language": "Solidity",
+  "category": "Reliability",
+  "goal": "Develop a Solidity command-oriented project for failover scenarios with layout fixtures, stable geometry snapshots, and bounded memory input sets.",
+  "review_model": {
+    "terms": [
+      "budget pressure",
+      "failure width",
+      "recovery gap",
+      "runbook drift"
+    ],
+    "lanes": [
+      "ship",
+      "watch",
+      "hold"
+    ],
+    "score": "signal * 2 + slack + confidence - drag * 3",
+    "purpose": "surface the domain-specific cases that need the most careful review"
+  },
+  "cases": [
+    {
+      "name": "baseline",
+      "focus": "budget pressure",
+      "signal": 43,
+      "slack": 49,
+      "drag": 26,
+      "confidence": 51,
+      "score": 108,
+      "lane": "watch"
+    },
+    {
+      "name": "stress",
+      "focus": "failure width",
+      "signal": 58,
+      "slack": 48,
+      "drag": 20,
+      "confidence": 59,
+      "score": 163,
+      "lane": "ship"
+    },
+    {
+      "name": "edge",
+      "focus": "recovery gap",
+      "signal": 73,
+      "slack": 30,
+      "drag": 24,
+      "confidence": 86,
+      "score": 190,
+      "lane": "ship"
+    },
+    {
+      "name": "recovery",
+      "focus": "runbook drift",
+      "signal": 78,
+      "slack": 53,
+      "drag": 26,
+      "confidence": 92,
+      "score": 223,
+      "lane": "ship"
+    },
+    {
+      "name": "stale",
+      "focus": "budget pressure",
+      "signal": 71,
+      "slack": 50,
+      "drag": 25,
+      "confidence": 81,
+      "score": 198,
+      "lane": "ship"
+    }
+  ]
+}
